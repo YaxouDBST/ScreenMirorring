@@ -1,0 +1,130 @@
+# ==============================================
+# Build & Compilation
+# ==============================================
+build/
+dist/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+mirror_server
+compile_commands.json
+
+# ==============================================
+# CMake
+# ==============================================
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+CTestTestfile.cmake
+
+# ==============================================
+# IDE & Editors
+# ==============================================
+.vscode/
+.VS/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.xcodeproj/
+*.xcworkspace/
+*.swp
+*.swo
+*~
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# ==============================================
+# Dependencies & Packages
+# ==============================================
+*.deb
+*.rpm
+*.tar.gz
+*.zip
+node_modules/
+vcpkg_installed/
+
+# ==============================================
+# Logs & Temporary Files
+# ==============================================
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.env
+.env.local
+
+# ==============================================
+# OS Specific
+# ==============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.directory
+
+# ==============================================
+# Python
+# ==============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# ==============================================
+# Node/Web
+# ==============================================
+node_modules/
+npm-debug.log*
+.parcel-cache/
+dist/
+
+# ==============================================
+# Debugging
+# ==============================================
+*.dSYM/
+*.su
+*.gch
+*.pch
+core
+core.*
+vgcore.*
+
+# ==============================================
+# Memory profiling
+# ==============================================
+*.memprof
+callgrind.out.*
+massif.out.*
+
+# ==============================================
+# Test outputs
+# ==============================================
+coverage/
+*.gcda
+*.gcno
+
+# ==============================================
+# Project specific
+# ==============================================
+*.apk
+*.ipa
+.pair/
+pairing_records/

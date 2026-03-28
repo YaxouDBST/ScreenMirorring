@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iOS Screen Mirror</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📱 iOS Screen Mirror</h1>
+            <div class="header-info">
+                <span class="device-status" id="deviceStatus">Connecting...</span>
+            </div>
+        </header>
+
+        <main>
+            <!-- Screen Mirror Section -->
+            <div class="mirror-section">
+                <div class="mirror-container" id="mirrorContainer">
+                    <img id="screenDisplay" src="/screenshot" alt="iOS Screen" class="screen-display">
+                    <div class="loading-spinner" id="loadingSpinner">
+                        <div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Control Panel -->
+            <div class="control-panel">
+                <section class="control-section">
+                    <h3>📷 Capture</h3>
+                    <div class="button-group">
+                        <button id="captureBtn" class="btn btn-primary" onclick="captureFrame()">
+                            📸 Capture Screenshot
+                        </button>
+                        <button id="streamBtn" class="btn btn-secondary" onclick="toggleStream()">
+                            ▶️ Start Stream (30 FPS)
+                        </button>
+                    </div>
+                </section>
+
+                <section class="control-section">
+                    <h3>🎮 Device Controls</h3>
+                    <div class="button-group">
+                        <button class="btn" onclick="sendHomeButton()">🏠 Home</button>
+                        <button class="btn" onclick="sendLockButton()">🔒 Lock</button>
+                        <button class="btn" onclick="sendVolumeUp()">🔊 Vol +</button>
+                        <button class="btn" onclick="sendVolumeDown()">🔉 Vol -</button>
+                    </div>
+                </section>
+
+                <section class="control-section">
+                    <h3>⚙️ Settings</h3>
+                    <div class="settings-group">
+                        <label>Quality:</label>
+                        <input type="range" id="quality" min="1" max="100" value="80" 
+                               onchange="updateQuality(this.value)">
+                        <span id="qualityValue">80%</span>
+                    </div>
+                    <div class="settings-group">
+                        <label>Frame Rate:</label>
+                        <select id="frameRate" onchange="updateFrameRate(this.value)">
+                            <option value="15">15 FPS</option>
+                            <option value="20">20 FPS</option>
+                            <option value="30" selected>30 FPS</option>
+                            <option value="60">60 FPS</option>
+                        </select>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Statistics -->
+            <div class="stats-panel">
+                <h3>📊 Statistics</h3>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-label">Status</span>
+                        <span class="stat-value" id="statusValue">Idle</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">FPS</span>
+                        <span class="stat-value" id="fpsValue">0</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Latency</span>
+                        <span class="stat-value" id="latencyValue">0ms</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Frames Captured</span>
+                        <span class="stat-value" id="frameCountValue">0</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>iOS Screen Mirror v0.1.0 | Wired USB Connection Only</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
